@@ -37,11 +37,11 @@
   "license": "MIT",
   "description": "Visual Git Client (Ungit) — reverse-proxied through the VibeControls agent",
   "dependencies": {
-    "@vibecontrols/plugin-sdk": "2026.601.1",
+    "@vibecontrols/plugin-sdk": "2026.1125.1",
     "ungit": "^1.5.28"
   },
   "devDependencies": {
-    "@burdenoff/toolchain": "2026.1107.14",
+    "@burdenoff/toolchain": "2026.1123.1",
     "@types/bun": "^1.4.4",
     "commander": "^15.0.0",
     "elysia": "^1.4.29",
