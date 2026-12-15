@@ -105,12 +105,6 @@ async function apiFetch(
 }
 
 // ---------------------------------------------------------------------------
-// Captured API key (set during onServerStart for proxy auth validation)
-// ---------------------------------------------------------------------------
-
-let agentApiKey: string | null = null;
-
-// ---------------------------------------------------------------------------
 // Plugin definition
 // ---------------------------------------------------------------------------
 
@@ -120,6 +114,8 @@ const PLUGIN_VERSION = "2026.531.2";
 export const createPlugin: VibePluginFactory = (
   _ctx: ProfileContext,
 ): VibePlugin => {
+  // Per-profile captured API key for proxy auth validation
+  let agentApiKey: string | null = null;
   const lifecycle = createLifecycleHooks({
     name: PLUGIN_NAME,
     telemetryEventName: "tool.ready",
