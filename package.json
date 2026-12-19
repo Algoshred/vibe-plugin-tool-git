@@ -35,7 +35,7 @@
     "url": "https://github.com/tvvignesh"
   },
   "license": "MIT",
-  "description": "Visual Git Client (Ungit) — reverse-proxied through the VibeControls agent",
+  "description": "Visual Git Client (Ungit) \u2014 reverse-proxied through the VibeControls agent",
   "dependencies": {
     "@vibecontrols/plugin-sdk": "2026.601.1",
     "ungit": "^1.5.28"
@@ -74,7 +74,8 @@
     "dist/**/*",
     "!dist/**/*.map",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "vibe-plugin.sig.json"
   ],
   "overrides": {
     "lodash": "4.18.1",
